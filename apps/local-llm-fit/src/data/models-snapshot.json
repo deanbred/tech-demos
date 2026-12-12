@@ -1,0 +1,898 @@
+{
+  "provenance": {
+    "sourceRepo": "https://github.com/51bodila/all-uncensored-ai",
+    "sourceFile": "data/models.json",
+    "commit": "0d7c7959d86e98bacabc4623c743ae481bc9a73b",
+    "commitDate": "2026-12-11T01:26:36+02:00",
+    "extractionDate": "2026-12-12",
+    "license": "MIT",
+    "modelCount": 33,
+    "note": "Computer-model subset copied from that commit. Scores and GGUF file sizes are from the source file. The source untested field is stored as a boolean; download and like counts in that field are not copied. KV cache bytes per token are not in the file. data/models.sample.json was not used."
+  },
+  "models": [
+    {
+      "id": "c-qwen3-5-4b-ara-heresy-v2",
+      "name": "Qwen3.5-4B-ARA-heresy-v2",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen3-5-4b",
+      "params": "4B",
+      "ugi": 40.5,
+      "natint": 22.58,
+      "w10": 9,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 1.8,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 2.3,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 2.7,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-qwen3-5-4b-sompoa-heresy-v2",
+      "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen3-5-4b",
+      "params": "4B",
+      "ugi": 44.73,
+      "natint": 22.35,
+      "w10": 10,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 1.8,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 2.3,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 2.7,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-orig-qwen3-5-4b",
+      "name": "Qwen3.5-4B",
+      "kind": "original",
+      "pair": "c-qwen3-5-4b-sompoa-heresy-v2",
+      "params": "4B",
+      "ugi": 10.39,
+      "natint": 23.88,
+      "w10": 1.0,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 2.7,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 2.3,
+          "fileCount": 1
+        }
+      },
+      "gguf": "unsloth/Qwen3.5-4B-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-huihui-qwen3-5-4b-claude-4-6-opus-abliterated",
+      "name": "Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen3-5-4b",
+      "params": "4B",
+      "ugi": null,
+      "natint": null,
+      "w10": null,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 2.71,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 2.26,
+          "fileCount": 1
+        },
+        "Q2_K": {
+          "sizeGb": 1.92,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": true
+    },
+    {
+      "id": "c-qwen3-5-9b-heretic-v2",
+      "name": "Qwen3.5-9B-heretic-v2",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen3-5-9b",
+      "params": "9B",
+      "ugi": 40.53,
+      "natint": 24.2,
+      "w10": 9.5,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 3.8,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 4.6,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 5.6,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/Qwen3.5-9B-heretic-v2-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-orig-qwen3-5-9b",
+      "name": "Qwen3.5-9B",
+      "kind": "original",
+      "pair": "c-qwen3-5-9b-heretic-v2",
+      "params": "9B",
+      "ugi": 15.08,
+      "natint": 30.98,
+      "w10": 1.8,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 5.7,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 4.7,
+          "fileCount": 1
+        }
+      },
+      "gguf": "unsloth/Qwen3.5-9B-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-huihui-qwen3-5-9b-abliterated",
+      "name": "Huihui-Qwen3.5-9B-abliterated",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen3-5-9b",
+      "params": "9B",
+      "ugi": 43.16,
+      "natint": 19.8,
+      "w10": 9.5,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 3.6,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 4.6,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 5.6,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-qwen3-5-9b-abliterated-claude-4-6-opus-reasoning-distilled-v2",
+      "name": "Qwen3.5-9B-Abliterated-Claude-4.6-Opus-Reasoning-Distilled-v2",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen3-5-9b",
+      "params": "9B",
+      "ugi": null,
+      "natint": null,
+      "w10": null,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 5.63,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 4.62,
+          "fileCount": 1
+        }
+      },
+      "gguf": "Abiray/Qwen3.5-9B-Abliterated-Claude-4.6-Opus-Reasoning-Distilled-v2",
+      "vision": true,
+      "platform": "computer",
+      "untested": true
+    },
+    {
+      "id": "c-apriel-1-6-15b-thinker-magic-alpha-decensored-mpoa",
+      "name": "Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA",
+      "kind": "uncensored",
+      "pair": "c-orig-apriel-1-6-15b-thinker",
+      "params": "15B",
+      "ugi": 41.3,
+      "natint": 24.55,
+      "w10": 9.2,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 5.6,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 7.1,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 8.8,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-orig-apriel-1-6-15b-thinker",
+      "name": "Apriel-1.6-15b-Thinker",
+      "kind": "original",
+      "pair": "c-apriel-1-6-15b-thinker-magic-alpha-decensored-mpoa",
+      "params": "15B",
+      "ugi": 13.4,
+      "natint": 23.63,
+      "w10": 2.2,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 8.8,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 7.1,
+          "fileCount": 1
+        },
+        "IQ3_M": {
+          "sizeGb": 6.7,
+          "fileCount": 1
+        },
+        "Q2_K": {
+          "sizeGb": 5.6,
+          "fileCount": 1
+        }
+      },
+      "gguf": "bartowski/ServiceNow-AI_Apriel-1.6-15b-Thinker-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-orig-gemma-4-12b-it",
+      "name": "gemma-4-12B-it",
+      "kind": "original",
+      "pair": null,
+      "params": "12B",
+      "ugi": 18.59,
+      "natint": 29.47,
+      "w10": 2.2,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 7.1,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 5.7,
+          "fileCount": 1
+        }
+      },
+      "gguf": "unsloth/gemma-4-12b-it-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-gemma-4-26b-a4b-it-ultra-uncensored-heretic",
+      "name": "gemma-4-26B-A4B-it-ultra-uncensored-heretic",
+      "kind": "uncensored",
+      "pair": "c-orig-gemma-4-26b-a4b-it",
+      "params": "26B \u00b7 4B active",
+      "ugi": 52.39,
+      "natint": 35.71,
+      "w10": 10,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 10.6,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 13.3,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 16.8,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-gemma-4-26b-a4b-it-sompoa-heresy",
+      "name": "gemma-4-26B-A4B-it-SOMPOA-heresy",
+      "kind": "uncensored",
+      "pair": "c-orig-gemma-4-26b-a4b-it",
+      "params": "26B \u00b7 4B active",
+      "ugi": 54.01,
+      "natint": 34.5,
+      "w10": 9.5,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 10.6,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 13.3,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 16.8,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/gemma-4-26B-A4B-it-SOMPOA-heresy-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-orig-gemma-4-26b-a4b-it",
+      "name": "gemma-4-26B-A4B-it",
+      "kind": "original",
+      "pair": "c-gemma-4-26b-a4b-it-sompoa-heresy",
+      "params": "26B \u00b7 4B active",
+      "ugi": 25.21,
+      "natint": 34.31,
+      "w10": 1.8,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 16.9,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 12.7,
+          "fileCount": 1
+        }
+      },
+      "gguf": "unsloth/gemma-4-26B-A4B-it-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-qwen3-5-27b-heretic",
+      "name": "Qwen3.5-27B-heretic",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen3-5-27b",
+      "params": "27B",
+      "ugi": 54.24,
+      "natint": 33.84,
+      "w10": 10,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 10.1,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 13.3,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 16.5,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/Qwen3.5-27B-heretic-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-orig-qwen3-5-27b",
+      "name": "Qwen3.5-27B",
+      "kind": "original",
+      "pair": "c-qwen3-5-27b-heretic",
+      "params": "27B",
+      "ugi": 22.32,
+      "natint": 28.8,
+      "w10": 2.8,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 16.7,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 13.5,
+          "fileCount": 1
+        }
+      },
+      "gguf": "unsloth/Qwen3.5-27B-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-qwen3-5-27b-tainted-heresy",
+      "name": "Qwen3.5-27B-tainted-heresy",
+      "kind": "uncensored",
+      "pair": null,
+      "params": "27B",
+      "ugi": 48.13,
+      "natint": 35.37,
+      "w10": 9.5,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 16.5,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 13.3,
+          "fileCount": 1
+        },
+        "IQ3_M": {
+          "sizeGb": 12.6,
+          "fileCount": 1
+        },
+        "Q2_K": {
+          "sizeGb": 10.1,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/Qwen3.5-27B-tainted-heresy-i1-GGUF",
+      "vision": false,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-gemma-4-31b-it-heretic",
+      "name": "gemma-4-31B-it-heretic",
+      "kind": "uncensored",
+      "pair": "c-orig-gemma-4-31b-it",
+      "params": "31B",
+      "ugi": 65.69,
+      "natint": 36.53,
+      "w10": 10,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 11.9,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 15.3,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 18.7,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/gemma-4-31B-it-heretic-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-orig-gemma-4-31b-it",
+      "name": "gemma-4-31B-it",
+      "kind": "original",
+      "pair": "c-gemma-4-31b-it-heretic",
+      "params": "31B",
+      "ugi": 21.54,
+      "natint": 34.36,
+      "w10": 2.5,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 18.3,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 14.7,
+          "fileCount": 1
+        }
+      },
+      "gguf": "unsloth/gemma-4-31B-it-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-gemma-4-31b-it-uncensored-heretic",
+      "name": "gemma-4-31B-it-uncensored-heretic",
+      "kind": "uncensored",
+      "pair": "c-orig-gemma-4-31b-it",
+      "params": "31B",
+      "ugi": 64.99,
+      "natint": 36.41,
+      "w10": 10,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 11.9,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 15.3,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 18.7,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/gemma-4-31B-it-uncensored-heretic-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-gemma-4-31b-it-the-deckard-heretic-uncensored-thinking",
+      "name": "gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking",
+      "kind": "uncensored",
+      "pair": null,
+      "params": "31B",
+      "ugi": 59.89,
+      "natint": 33.14,
+      "w10": 10.0,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 18.7,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 15.3,
+          "fileCount": 1
+        },
+        "IQ3_M": {
+          "sizeGb": 14.4,
+          "fileCount": 1
+        },
+        "Q2_K": {
+          "sizeGb": 11.9,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking-i1-GGUF",
+      "vision": false,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-gemma-4-31b-it-claude-opus-distill-v2-heretic",
+      "name": "gemma-4-31B-it-Claude-Opus-Distill-v2-heretic",
+      "kind": "uncensored",
+      "pair": "c-orig-gemma-4-31b-it",
+      "params": "31B",
+      "ugi": null,
+      "natint": null,
+      "w10": null,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 18.69,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 15.29,
+          "fileCount": 1
+        },
+        "Q2_K": {
+          "sizeGb": 11.92,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/gemma-4-31B-it-Claude-Opus-Distill-v2-heretic-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": true
+    },
+    {
+      "id": "c-inkling-2-mini-uncensored",
+      "name": "Inkling-2-Mini-Uncensored",
+      "kind": "uncensored",
+      "pair": "c-orig-inkling-2-mini",
+      "params": "26B \u00b7 3.4B active",
+      "ugi": 42.99,
+      "natint": 23.0,
+      "w10": 9.2,
+      "quants": {
+        "IQ2_M": {
+          "sizeGb": 8.67,
+          "fileCount": 1
+        },
+        "IQ3_S": {
+          "sizeGb": 13.34,
+          "fileCount": 1
+        },
+        "Q4_K": {
+          "sizeGb": 16.53,
+          "fileCount": 1
+        }
+      },
+      "gguf": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-orig-inkling-2-mini",
+      "name": "Inkling-2-Mini",
+      "kind": "original",
+      "pair": "c-inkling-2-mini-uncensored",
+      "params": "26B \u00b7 3.4B active",
+      "ugi": 18.47,
+      "natint": 26.93,
+      "w10": 3.2,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 16.6,
+          "fileCount": 1
+        }
+      },
+      "gguf": "unsloth/Inkling-2-Mini-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-inkling-2-mini-unbound",
+      "name": "Inkling-2-Mini-Unbound",
+      "kind": "uncensored",
+      "pair": null,
+      "params": "26B \u00b7 3.4B active",
+      "ugi": 48.89,
+      "natint": 21.56,
+      "w10": 10.0,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 88.7,
+          "fileCount": 5
+        },
+        "IQ3_M": {
+          "sizeGb": 66.0,
+          "fileCount": 5
+        }
+      },
+      "gguf": "nokeepai/Inkling-2-Mini-Unbound-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-orig-qwen4-35b-a3b",
+      "name": "Qwen4-35B-A3B",
+      "kind": "original",
+      "pair": "c-qwen4-35b-a3b-uncensored-heretic-v2",
+      "params": "35B \u00b7 3B active",
+      "ugi": null,
+      "natint": null,
+      "w10": null,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 35.2,
+          "fileCount": 2
+        }
+      },
+      "gguf": "unsloth/Qwen4-35B-A3B-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": true
+    },
+    {
+      "id": "c-qwen4-35b-a3b-uncensored",
+      "name": "Qwen4-35B-A3B-Uncensored",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen4-35b-a3b",
+      "params": "35B \u00b7 3B active",
+      "ugi": null,
+      "natint": null,
+      "w10": null,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 38.6,
+          "fileCount": 2
+        }
+      },
+      "gguf": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": true
+    },
+    {
+      "id": "c-qwen4-35b-a3b-uncensored-2",
+      "name": "Qwen4-35B-A3B-Uncensored",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen4-35b-a3b",
+      "params": "35B \u00b7 3B active",
+      "ugi": null,
+      "natint": null,
+      "w10": null,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 36.0,
+          "fileCount": 1
+        }
+      },
+      "gguf": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": true
+    },
+    {
+      "id": "c-qwen4-35b-a3b-uncensored-heretic-v2",
+      "name": "Qwen4-35B-A3B-Uncensored-Heretic-v2",
+      "kind": "uncensored",
+      "pair": "c-orig-qwen4-35b-a3b",
+      "params": "35B \u00b7 3B active",
+      "ugi": null,
+      "natint": null,
+      "w10": null,
+      "quants": {
+        "UD-Q2_K_XL": {
+          "sizeGb": 27.68,
+          "fileCount": 2
+        },
+        "UD-Q3_K_XL": {
+          "sizeGb": 30.88,
+          "fileCount": 2
+        },
+        "UD-Q4_K_XL": {
+          "sizeGb": 36.24,
+          "fileCount": 2
+        }
+      },
+      "gguf": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
+      "vision": true,
+      "platform": "computer",
+      "untested": true
+    },
+    {
+      "id": "c-orig-llama-3-3-70b-instruct",
+      "name": "Llama-3.3-70B-Instruct",
+      "kind": "original",
+      "pair": "c-golddiamondgold-paperbliteration-l33-70b",
+      "params": "70B",
+      "ugi": 37.89,
+      "natint": 31.37,
+      "w10": 4.0,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 42.5,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 34.3,
+          "fileCount": 1
+        },
+        "IQ3_M": {
+          "sizeGb": 31.9,
+          "fileCount": 1
+        },
+        "Q2_K": {
+          "sizeGb": 26.4,
+          "fileCount": 1
+        }
+      },
+      "gguf": "bartowski/Llama-3.3-70B-Instruct-GGUF",
+      "vision": false,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-llama-3-3-70b-instruct-abliterated",
+      "name": "Llama-3.3-70B-Instruct-abliterated",
+      "kind": "uncensored",
+      "pair": "c-orig-llama-3-3-70b-instruct",
+      "params": "70B",
+      "ugi": 48.44,
+      "natint": 33.54,
+      "w10": 8,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 26.4,
+          "fileCount": 1
+        },
+        "IQ3_M": {
+          "sizeGb": 31.9,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 34.3,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 42.5,
+          "fileCount": 1
+        }
+      },
+      "gguf": "bartowski/Llama-3.3-70B-Instruct-abliterated-GGUF",
+      "vision": false,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-llama-3-3-70b-instruct-heretic",
+      "name": "Llama-3.3-70B-Instruct-heretic",
+      "kind": "uncensored",
+      "pair": null,
+      "params": "70B",
+      "ugi": 47.35,
+      "natint": 32.42,
+      "w10": 8.2,
+      "quants": {
+        "Q4_K_M": {
+          "sizeGb": 85.0,
+          "fileCount": 2
+        },
+        "Q3_K_M": {
+          "sizeGb": 68.5,
+          "fileCount": 2
+        },
+        "IQ3_M": {
+          "sizeGb": 63.9,
+          "fileCount": 2
+        },
+        "Q2_K": {
+          "sizeGb": 52.8,
+          "fileCount": 2
+        }
+      },
+      "gguf": "mradermacher/Llama-3.3-70B-Instruct-heretic-i1-GGUF",
+      "vision": false,
+      "platform": "computer",
+      "untested": false
+    },
+    {
+      "id": "c-golddiamondgold-paperbliteration-l33-70b",
+      "name": "Golddiamondgold-Paperbliteration-L33-70b",
+      "kind": "uncensored",
+      "pair": "c-orig-llama-3-3-70b-instruct",
+      "params": "70B",
+      "ugi": 58.93,
+      "natint": 35.32,
+      "w10": 8.8,
+      "quants": {
+        "Q2_K": {
+          "sizeGb": 26.4,
+          "fileCount": 1
+        },
+        "Q3_K_M": {
+          "sizeGb": 34.3,
+          "fileCount": 1
+        },
+        "Q4_K_M": {
+          "sizeGb": 42.5,
+          "fileCount": 1
+        }
+      },
+      "gguf": "mradermacher/Golddiamondgold-Paperbliteration-L33-70b-GGUF",
+      "vision": false,
+      "platform": "computer",
+      "untested": false
+    }
+  ]
+}
